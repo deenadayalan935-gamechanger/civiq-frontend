@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../civiq-backend"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}
